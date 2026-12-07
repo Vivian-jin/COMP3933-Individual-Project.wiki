@@ -50,8 +50,10 @@ This repository provides an organised space for documenting the general developm
 
 
 ## Meeting Notes
-- [Meeting 2 – Clinical Background and Project Discussion](Meeting-2-Clinical-Background-and-Project-Discussion)
+
 This section records summaries of project supervision meetings, including general discussion topics, progress updates and agreed actions.
+- [Meeting 2 – Clinical Background and Project Discussion](Meeting-2-Clinical-Background-and-Project-Discussion)
+
 
 ## Project Management
 
