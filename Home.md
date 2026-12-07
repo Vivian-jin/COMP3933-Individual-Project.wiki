@@ -56,6 +56,7 @@ This section records summaries of project supervision meetings, including genera
 ## Project Management
 
 GitHub is used to organise project documentation, track development progress and manage project tasks.
+
 ---
 
 *This repository is maintained as part of the COMP3933 Individual Project, University of Leeds.*
