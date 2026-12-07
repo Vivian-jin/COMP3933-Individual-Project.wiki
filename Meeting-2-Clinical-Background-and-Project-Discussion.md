@@ -1,5 +1,3 @@
-### Meeting 2 – Clinical Background and Project Discussion
-
 **Date:** 7 December 2026
 
 **Participants:** Dr Ping Lu (Project Supervisor), Dr Bobby Bhartia (Consultant in Thoracic and Oncological Radiology, Leeds Teaching Hospitals NHS Trust), Yujie Jin, Shuyi, Leon and Aradhya.
