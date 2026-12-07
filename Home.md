@@ -2,7 +2,7 @@
 
 Welcome to the documentation page for my COMP3933 Individual Project at the University of Leeds.
 
-## Project Overview
+## Overview
 
 **Project Title:** Evaluating AI for Lung Cancer Detection in Chest X-rays
 
@@ -16,7 +16,7 @@ Artificial intelligence is increasingly being explored in medical imaging, inclu
 
 This project focuses on exploring and evaluating AI-based approaches for lung cancer detection, with an emphasis on understanding model performance, reliability and limitations.
 
-## Project Aim
+## Aim
 
 The aim of this project is to investigate the application of AI methods to chest X-ray analysis and evaluate their potential, strengths and limitations.
 
@@ -35,7 +35,7 @@ This repository provides an organised space for documenting the general developm
 - Supervision & Meeting Records
 - Academic References
 
-## Project Timeline
+## Timeline
 
 | Period | Stage |
 |---|---|
@@ -48,10 +48,14 @@ This repository provides an organised space for documenting the general developm
 | 25–28 March 2027 | Supervisor review and final revisions |
 | 29–31 March 2027 | Final approval and submission |
 
+
+## Meeting Notes
+
+This section records summaries of project supervision meetings, including general discussion topics, progress updates and agreed actions.
+
 ## Project Management
 
 GitHub is used to organise project documentation, track development progress and manage project tasks.
-
 ---
 
 *This repository is maintained as part of the COMP3933 Individual Project, University of Leeds.*
